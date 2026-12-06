@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "727268969676",
+    "project_id": "taskora-e7620",
+    "storage_bucket": "taskora-e7620.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:727268969676:android:2ac621a913f49ca17b0669",
+        "android_client_info": {
+          "package_name": "com.example.taskora"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAB7xmTGy_a6lZ3_t4QFV002GjPZrNRd_E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
